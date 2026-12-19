@@ -5,7 +5,7 @@ namespace MediaWiki\Skins\Foreground;
 use BaseTemplate;
 use MediaWiki\Linker\Linker;
 use MediaWiki\MediaWikiServices;
-use Sanitizer;
+use MediaWiki\Parser\Sanitizer;
 use Skin;
 
 /**
