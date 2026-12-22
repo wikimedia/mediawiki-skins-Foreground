@@ -1,9 +1,12 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"foreground-desc": "ہک جلد ݙیندے جیڑھی تہاݙے مواد کوں اڳاڑ وچ رکھݨ تے زور ݙیندی ہے",
+	"foreground-browsermsg": "Internet Explorer دے ایں ورژن وچ توقع دے مطابق کائنی نظر آ سڳدا۔ اساں سفارش کریندے ہیں جو تساں Internet Explorer دے نویں ورژن تے اپ گریڈ کرو یا Firefox یا Chrome جیہے براؤزر تے ونڄو۔",
 	"foreground-menutitle": "مینیو",
 	"foreground-menunavback": "پچھوں"
 }
